@@ -14,6 +14,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("openrgb -p pcoff") -- Starts a openrgb profile
 	hl.exec_cmd("quickshell") -- Notification daemon and wallpaper switcher
 	hl.exec_cmd("awww-daemon") -- Wallpaper (awww img ...)
+	hl.exec_cmd("calcurse --daemon") -- Reminders for appointments
 
 	-- Disabled
 	-- hl.exec_cmd("~/.config/waybar/scripts/launch.sh") -- Waybar start script bc 2 monitors
