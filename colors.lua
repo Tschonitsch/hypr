@@ -6,24 +6,24 @@
 --    \_| |_/\__,_|\__\___/|___/\__\__,_|_|   \__|
 
 -- Primary
-primary = "rgba(bfcab7ff)"
-on_primary = "rgba(293326ff)"
-primary_container = "rgba(3f4a3bff)"
-on_primary_container = "rgba(dbe6d2ff)"
+primary = "rgba(c2c6d6ff)"
+on_primary = "rgba(2b303cff)"
+primary_container = "rgba(424753ff)"
+on_primary_container = "rgba(dee2f2ff)"
 -- Primary
 
 -- Secondary
-secondary = "rgba(c3c8bcff)"
-on_secondary = "rgba(2c3229ff)"
-secondary_container = "rgba(43483fff)"
-on_secondary_container = "rgba(dfe4d8ff)"
+secondary = "rgba(c4c6d0ff)"
+on_secondary = "rgba(2e3038ff)"
+secondary_container = "rgba(44474fff)"
+on_secondary_container = "rgba(e1e2ecff)"
 -- Secondary
 
 -- Tertiary
-tertiary = "rgba(bbcbb2ff)"
-on_tertiary = "rgba(263422ff)"
-tertiary_container = "rgba(3c4b37ff)"
-on_tertiary_container = "rgba(d7e8cdff)"
+tertiary = "rgba(bfc6dcff)"
+on_tertiary = "rgba(293041ff)"
+tertiary_container = "rgba(3f4759ff)"
+on_tertiary_container = "rgba(dbe2f9ff)"
 -- Tertiary
 
 -- Error
@@ -34,27 +34,27 @@ on_error_container = "rgba(ffdad6ff)"
 -- Error
 
 -- Background
-background = "rgba(131412ff)"
-on_background = "rgba(e4e2dfff)"
+background = "rgba(131315ff)"
+on_background = "rgba(e4e2e3ff)"
 -- Background
 
 -- Surface
-surface = "rgba(131412ff)"
-on_surface = "rgba(e4e2dfff)"
-surface_variant = "rgba(474745ff)"
-on_surface_variant = "rgba(c8c6c3ff)"
-surface_dim = "rgba(131412ff)"
-surface_bright = "rgba(393937ff)"
-surface_container = "rgba(1f201eff)"
-surface_container_high = "rgba(2a2a28ff)"
-surface_container_highest = "rgba(343533ff)"
-surface_container_low = "rgba(1b1c1aff)"
-surface_container_lowest = "rgba(0e0e0dff)"
+surface = "rgba(131315ff)"
+on_surface = "rgba(e4e2e3ff)"
+surface_variant = "rgba(474648ff)"
+on_surface_variant = "rgba(c8c6c7ff)"
+surface_dim = "rgba(131315ff)"
+surface_bright = "rgba(39393aff)"
+surface_container = "rgba(1f1f21ff)"
+surface_container_high = "rgba(2a2a2bff)"
+surface_container_highest = "rgba(353436ff)"
+surface_container_low = "rgba(1b1b1dff)"
+surface_container_lowest = "rgba(0e0e0fff)"
 -- Surface
 
 -- Outline
-outline = "rgba(91918eff)"
-outline_variant = "rgba(474745ff)"
+outline = "rgba(929092ff)"
+outline_variant = "rgba(474648ff)"
 -- Outline
 
 -- Shadow
