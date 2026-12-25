@@ -164,10 +164,11 @@ hl.layer_rule({
     no_anim = true,
 })
 
--- Launcher and notification center grow out of the frame by themselves
+-- Launcher, notification center, quick menu and sliders grow out of the frame by
+-- themselves. A second animation would tear them off the frame for a moment.
 hl.layer_rule({
     name = "quickshell-panels",
-    match = { namespace = "quickshell-(launcher|notification-center)" },
+    match = { namespace = "quickshell-(launcher|notification-center|quick|brightness)" },
     no_anim = true,
 })
 -- ---------- rules ----------
