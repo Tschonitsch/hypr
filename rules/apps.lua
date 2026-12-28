@@ -157,6 +157,14 @@ hl.window_rule({
     center = true,
 })
 
+-- Screen of the phone (scrcpy), opened from the bar: keeps the shape of a phone
+hl.window_rule({
+    name = "phone-mirror",
+    match = { title = "Phone mirror" },
+    float = true,
+    center = true,
+})
+
 -- Status bar: slides by itself, so no additional fade or slide from Hyprland
 hl.layer_rule({
     name = "quickshell-bar",
